@@ -1,0 +1,24 @@
+==========================================================================
+EVAL HARNESS — 4 dimensions per case (accuracy / action / flags / budget)
+==========================================================================
+
+[PASS] case_1_min_viable_spend
+  accuracy_ok=True  action_ok=True  flag_recall=1.0  budget_ok=True (total=$85000)
+    - google_search_retargeting rec=$85000   gt=$85000   acc=True  act=scale/scale flags=[] gt=[]
+    - tiktok_display_prospecting rec=$0       gt=$0       acc=True  act=pause/pause flags=['below_min_spend'] gt=['below_min_spend']
+
+[PASS] case_2_opportunity_cost_and_saturation
+  accuracy_ok=True  action_ok=True  flag_recall=1.0  budget_ok=True (total=$85000)
+    - meta_retargeting_core    rec=$39489   gt=$40000   acc=True  act=reduce/reduce flags=['volatility'] gt=['volatility']
+    - google_prospecting_broad rec=$45511   gt=$45000   acc=True  act=scale/scale flags=[] gt=[]
+
+[PASS] case_3_platform_concentration
+  accuracy_ok=True  action_ok=True  flag_recall=1.0  budget_ok=True (total=$85000)
+    - meta_1                   rec=$22902   gt=$23375   acc=True  act=reduce/reduce flags=['platform_concentration'] gt=['platform_concentration']
+    - meta_2                   rec=$23848   gt=$23375   acc=True  act=reduce/reduce flags=['platform_concentration'] gt=['platform_concentration']
+    - google_1                 rec=$38250   gt=$38250   acc=True  act=scale/scale flags=[] gt=[]
+
+==========================================================================
+RESULT: 3/3 cases passed  (minimum bar: 2/3)
+VERDICT: PASS
+==========================================================================

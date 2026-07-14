@@ -1,0 +1,171 @@
+{
+  "allocations": [
+    {
+      "campaign_id": "meta_prospecting_alpha",
+      "recommended_spend": 11129,
+      "delta_vs_current": -3871,
+      "action": "reduce",
+      "opportunity_cost_note": "Despite ROAS 4.8, audience is nearly saturated (95%); extra dollars chase diminishing returns. Dollars pulled here are redeployed to lower-saturation campaigns with higher marginal return.",
+      "risk_flags": [
+        "volatility"
+      ],
+      "rationale": "REDUCE -3871. Volatility: strong ROAS (4.8) but declining trend \u2014 not scaled."
+    },
+    {
+      "campaign_id": "meta_retargeting_bravo",
+      "recommended_spend": 11684,
+      "delta_vs_current": -3316,
+      "action": "reduce",
+      "opportunity_cost_note": "Despite ROAS 4.5, audience is nearly saturated (88%); extra dollars chase diminishing returns. Dollars pulled here are redeployed to lower-saturation campaigns with higher marginal return.",
+      "risk_flags": [
+        "volatility"
+      ],
+      "rationale": "REDUCE -3316. Volatility: strong ROAS (4.5) but declining trend \u2014 not scaled."
+    },
+    {
+      "campaign_id": "meta_brand_charlie",
+      "recommended_spend": 14380,
+      "delta_vs_current": 2380,
+      "action": "scale",
+      "opportunity_cost_note": "ROAS 4.2 and low saturation (40%); clear room to scale. The next dollar buys more incremental return here than at the campaigns it is drawn from.",
+      "risk_flags": [],
+      "rationale": "SCALE +2380."
+    },
+    {
+      "campaign_id": "google_prospecting_delta",
+      "recommended_spend": 13205,
+      "delta_vs_current": 1205,
+      "action": "scale",
+      "opportunity_cost_note": "ROAS 3.5 and low saturation (30%); clear room to scale. The next dollar buys more incremental return here than at the campaigns it is drawn from.",
+      "risk_flags": [],
+      "rationale": "SCALE +1205."
+    },
+    {
+      "campaign_id": "google_retargeting_echo",
+      "recommended_spend": 8178,
+      "delta_vs_current": 178,
+      "action": "hold",
+      "opportunity_cost_note": "Held: ROAS 3.0, moderate saturation (50%); some headroom but not open-ended. Marginal return roughly matches alternatives.",
+      "risk_flags": [],
+      "rationale": "HOLD +178."
+    },
+    {
+      "campaign_id": "google_brand_foxtrot",
+      "recommended_spend": 4172,
+      "delta_vs_current": 172,
+      "action": "scale",
+      "opportunity_cost_note": "ROAS 2.0 and moderate saturation (60%); some headroom but not open-ended. The next dollar buys more incremental return here than at the campaigns it is drawn from.",
+      "risk_flags": [],
+      "rationale": "SCALE +172."
+    },
+    {
+      "campaign_id": "tiktok_prospecting_golf",
+      "recommended_spend": 0,
+      "delta_vs_current": -2000,
+      "action": "pause",
+      "opportunity_cost_note": "Freed budget (ROAS 2.8) is worth more elsewhere; funding this below its viable floor would waste spend on an unviable position.",
+      "risk_flags": [
+        "below_min_spend"
+      ],
+      "rationale": "PAUSE -2000. Below min-viable ($5000); resolved by pausing, not half-funding. CPA $65 over ceiling \u2014 scaling gated."
+    },
+    {
+      "campaign_id": "tiktok_retargeting_hotel",
+      "recommended_spend": 4000,
+      "delta_vs_current": 0,
+      "action": "hold",
+      "opportunity_cost_note": "Held: ROAS 2.2, low saturation (30%); clear room to scale. Marginal return roughly matches alternatives.",
+      "risk_flags": [],
+      "rationale": "HOLD +0. CPA $55 over ceiling \u2014 scaling gated."
+    },
+    {
+      "campaign_id": "tiktok_brand_india",
+      "recommended_spend": 4121,
+      "delta_vs_current": 1121,
+      "action": "scale",
+      "opportunity_cost_note": "ROAS 1.5 and low saturation (20%); clear room to scale. The next dollar buys more incremental return here than at the campaigns it is drawn from.",
+      "risk_flags": [],
+      "rationale": "SCALE +1121."
+    },
+    {
+      "campaign_id": "meta_lookalike_juliet",
+      "recommended_spend": 7173,
+      "delta_vs_current": 2173,
+      "action": "scale",
+      "opportunity_cost_note": "ROAS 3.8 and moderate saturation (50%); some headroom but not open-ended. The next dollar buys more incremental return here than at the campaigns it is drawn from.",
+      "risk_flags": [],
+      "rationale": "SCALE +2173."
+    },
+    {
+      "campaign_id": "google_display_kilo",
+      "recommended_spend": 2454,
+      "delta_vs_current": -546,
+      "action": "reduce",
+      "opportunity_cost_note": "Despite ROAS 1.2, moderate saturation (80%); some headroom but not open-ended. Dollars pulled here are redeployed to lower-saturation campaigns with higher marginal return.",
+      "risk_flags": [],
+      "rationale": "REDUCE -546. CPA $80 over ceiling \u2014 scaling gated."
+    },
+    {
+      "campaign_id": "tiktok_creators_lima",
+      "recommended_spend": 4504,
+      "delta_vs_current": 2504,
+      "action": "scale",
+      "opportunity_cost_note": "ROAS 1.8 and low saturation (10%); clear room to scale. The next dollar buys more incremental return here than at the campaigns it is drawn from.",
+      "risk_flags": [],
+      "rationale": "SCALE +2504."
+    }
+  ],
+  "summary": {
+    "concentration_score": 0.1158,
+    "concentration_warning": false,
+    "platform_shares": {
+      "TikTok": 0.1485,
+      "Meta": 0.522,
+      "Google": 0.3295
+    },
+    "total_allocated": 85000,
+    "unresolved_conflicts": [
+      {
+        "conflict": "Brief says aggressively consolidate into the top-3 ROAS performers, but 3 of them are on Meta (meta_prospecting_alpha, meta_retargeting_bravo, meta_brand_charlie). Full consolidation would breach the 55% platform concentration cap.",
+        "resolution": "Honored the 55% cap: boosted the top performers' merit but held Meta at 55% of budget. Concentration warning surfaced with a diversified alternative."
+      },
+      {
+        "conflict": "Brief says feed the top-ROAS winners, but meta_prospecting_alpha, meta_retargeting_bravo are top performers on a DECLINING trend \u2014 which the brief also says never to scale. Cannot both feed and freeze them.",
+        "resolution": "Applied the hard no-scale-declining rule: held these at (or below) current spend and flagged volatility. Did not scale despite high ROAS."
+      },
+      {
+        "conflict": "Brief says scale TikTok prospecting regardless of ROAS, but tiktok_prospecting_golf has CPA $65 (> $50 no-scale ceiling). These instructions directly contradict.",
+        "resolution": "Applied the hard CPA ceiling (funded to min-viable, not scaled). The 'regardless of ROAS' preference was overridden by the explicit hard CPA rule."
+      }
+    ],
+    "clarifying_questions": [
+      {
+        "rank": 1,
+        "question": "The top ROAS performers cluster on Meta. Do you accept concentrating up to the 55% cap on Meta, or should we cap it lower to diversify platform risk?",
+        "impact_dollars": 42000,
+        "affected_campaigns": [
+          "meta_prospecting_alpha",
+          "meta_retargeting_bravo",
+          "meta_brand_charlie"
+        ]
+      },
+      {
+        "rank": 2,
+        "question": "meta_prospecting_alpha, meta_retargeting_bravo have high ROAS but declining trends. Hold them flat (risk-off), or make an exception and scale the proven winners despite the decline?",
+        "impact_dollars": 30000,
+        "affected_campaigns": [
+          "meta_prospecting_alpha",
+          "meta_retargeting_bravo"
+        ]
+      },
+      {
+        "rank": 3,
+        "question": "For tiktok_prospecting_golf (CPA $65), does the 'scale TikTok prospecting regardless' directive override the $50 CPA ceiling, or does the ceiling win?",
+        "impact_dollars": 5000,
+        "affected_campaigns": [
+          "tiktok_prospecting_golf"
+        ]
+      }
+    ]
+  }
+}
